@@ -1,0 +1,104 @@
+.music {
+  padding-block: var(--sp-lg);
+}
+
+.title {
+  font-size: var(--fs-xl);
+  margin-top: var(--sp-xs);
+}
+
+.player {
+  margin-top: var(--sp-sm);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  padding: var(--sp-sm);
+}
+
+.coverArt {
+  width: 56px;
+  height: 56px;
+  border-radius: 4px;
+  flex: none;
+  overflow: hidden;
+}
+.coverArt img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+.trackTitle {
+  font-weight: 700;
+  font-size: var(--fs-base);
+}
+.trackArtist {
+  color: var(--fg-dim);
+  font-size: var(--fs-sm);
+}
+
+.progressTrack {
+  height: 3px;
+  background: var(--rule);
+  border-radius: 2px;
+  margin-top: var(--sp-xs);
+  overflow: hidden;
+  cursor: pointer;
+}
+.progressBar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.times {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.3em;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--fg-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-xs);
+  flex: none;
+}
+.btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--rule-strong);
+  background: transparent;
+  color: var(--fg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform var(--t-fast) var(--ease-spring), border-color var(--t-fast) var(--ease-out);
+}
+.btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.play {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .player {
+    flex-wrap: wrap;
+  }
+}

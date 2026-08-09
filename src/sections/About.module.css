@@ -1,0 +1,38 @@
+.about {
+  padding-block: var(--sp-lg);
+}
+
+.header {
+  max-width: 60ch;
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  margin-top: var(--sp-xs);
+}
+
+.skills {
+  margin-top: var(--sp-lg);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--sp-lg) var(--sp-xl);
+}
+
+.group {
+  padding-top: var(--sp-sm);
+}
+
+.groupLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-faint);
+  margin-bottom: var(--sp-xs);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}

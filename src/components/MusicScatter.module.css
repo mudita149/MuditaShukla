@@ -1,0 +1,111 @@
+.wrap {
+  position: relative;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: radial-gradient(120% 100% at 50% 0%, var(--accent-soft), transparent 60%), var(--surface);
+  height: 440px;
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+.hint {
+  position: absolute;
+  top: var(--sp-xs);
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--fg-faint);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.tile {
+  position: absolute;
+  width: clamp(64px, 9vw, 104px);
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 1px solid var(--rule-strong);
+  cursor: pointer;
+  padding: 0;
+  background: var(--surface-2);
+  transition: transform var(--t-base) var(--ease-out), opacity var(--t-base) var(--ease-out),
+    box-shadow var(--t-base) var(--ease-out);
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+}
+
+.tile img {
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  object-fit: cover;
+}
+
+.cap {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  text-align: center;
+  opacity: 0;
+  transition: opacity var(--t-fast) var(--ease-out);
+  pointer-events: none;
+}
+.cap b {
+  display: block;
+  color: var(--fg);
+  font-weight: 600;
+}
+.cap i {
+  display: block;
+  color: var(--fg-faint);
+  font-style: normal;
+}
+
+.near {
+  transform: scale(1.18) !important;
+  box-shadow: 0 18px 34px -14px rgba(0, 0, 0, 0.7);
+}
+.near .cap {
+  opacity: 1;
+}
+.far {
+  opacity: 0.55;
+}
+.active img {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .wrap {
+    height: auto;
+    padding: var(--sp-sm);
+    display: flex;
+    gap: var(--sp-xs);
+    overflow-x: auto;
+    cursor: auto;
+  }
+  .hint {
+    display: none;
+  }
+  .tile {
+    position: static;
+    transform: none !important;
+    flex: none;
+  }
+  .cap {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
+  }
+}

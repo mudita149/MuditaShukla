@@ -1,0 +1,12 @@
+.canvas {
+  display: block;
+  width: 100%;
+  height: clamp(150px, 25vw, 320px);
+  margin-top: -0.4em;
+}
+
+@media (max-width: 640px) {
+  .canvas {
+    height: clamp(90px, 26vw, 160px);
+  }
+}

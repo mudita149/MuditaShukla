@@ -1,0 +1,19 @@
+.work {
+  padding-block: var(--sp-xl) var(--sp-lg);
+}
+
+.header {
+  max-width: 60ch;
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  margin-top: var(--sp-xs);
+}
+
+.list {
+  margin-top: var(--sp-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-md);
+}
